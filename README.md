@@ -1,7 +1,7 @@
 # Projektas nutolusi ir lokali repozitorija
 
 Mokomasis projektas.
-Nuoroda į projektą: [Projektas "Kačių puslapis"] (https://github.com/AminaJudenaite/1-projektas)
+Nuoroda į projektą: [Projektas "Nutolusi ir lokali repozitorija"] (https://github.com/AminaJudenaite/1-projektas)
 
 ## Naudotos technologijos
 * HTML, Git
